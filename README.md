@@ -1,3 +1,5 @@
+![FruitVision Backend](fruitvision-backend-banner.jpeg)
+
 # FruitVision — API de visão computacional
 
 API FastAPI para imagens, vídeos curtos e frames por WebSocket. A estrutura agora inclui os módulos importados, validação de entrada, gravação de vídeos e testes. **Modo padrão: demo, sem inferência de IA.** Nesse modo os resultados de detecção e segmentação são vazios e a resposta informa `mode=demo`.
